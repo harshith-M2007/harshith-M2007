@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Harshith M 👋
 
-<!--
-**harshith-M2007/harshith-M2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineering Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+🎓 CSE Undergraduate at SJCE, Mysuru.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Development and Problem Solving.
+
+🚀 Solved 300+ problems on LeetCode.
+
+🌱 Currently strengthening my Data Structures and Algorithms skills and exploring software development.
+
+### 🛠️ Languages & Technologies
+
+- Java
+- C
+- C++
+- Data Structures & Algorithms
+
+### 📊 Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/Harshith_m2007/)
+
+### 🎯 Goals
+
+- Strengthen problem-solving skills.
+- Build real-world software projects.
+- Learn full-stack development.
+- Contribute to open-source projects.
+
+### 📫 Connect With Me
+
+- GitHub: [@harshith-M2007](https://github.com/harshith-M2007)
