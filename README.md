@@ -31,3 +31,5 @@
 ### 📫 Connect With Me
 
 - GitHub: [@harshith-M2007](https://github.com/harshith-M2007)
+- LinkedIn: [Harshith M](https://www.linkedin.com/in/harshith-m-676188375/)
+- LeetCode: [Harshith](https://leetcode.com/u/Harshith_m2007/)
